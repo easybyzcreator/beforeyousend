@@ -1,0 +1,5 @@
+{
+  "name": "Before You Send",
+  "description": "Filtro Anti-Vergonha: Evite arrependimentos, carência excessiva e brigas desnecessárias nas suas conversas.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
